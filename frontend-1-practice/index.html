@@ -1,26 +1,147 @@
 <!DOCTYPE html>
 <html lang="ru">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Выбор даты и времени</title>
-    <link rel="stylesheet" href="styles.css" />
-  </head>
-  <body>
-    <!--
-      ЗАДАНИЕ
-      ========
-      Сверстать страницу выбора даты и времени по своему макету.
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LAVENDER BEAUTY — Выбор даты и времени</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
 
-      Пока это только вёрстка. Никакого JavaScript — ни кликов,
-      ни переходов, ни выбора дня. Всё статично.
+    <header class="header">
+        <a href="#" class="logo">LAVENDER BEAUTY</a>
 
-      Стили пишите в styles.css. Разметку — здесь.
-    -->
+        <nav class="navigation" aria-label="Основная навигация">
+            <a href="#">Главная</a>
+            <a href="#">Услуги</a>
+            <a href="#">Мастера</a>
+            <a href="#">Контакты</a>
+        </nav>
+    </header>
 
-    <div class="page">
-      <!-- Начните отсюда. Разметьте шапку, основную область
-           с календарём и слотами, подвал. -->
-    </div>
-  </body>
+    <main class="main">
+
+        <section class="intro">
+            <h1>Выберите дату и время</h1>
+            <p>Доступные даты и свободные интервалы для выбранного мастера.</p>
+        </section>
+
+        <nav class="steps" aria-label="Этапы записи">
+            <span class="step">01 Мастер</span>
+            <span class="step-line"></span>
+
+            <span class="step">02 Услуга</span>
+            <span class="step-line"></span>
+
+            <strong class="step active">03 Дата и время</strong>
+            <span class="step-line"></span>
+
+            <span class="step">04 Контакты</span>
+        </nav>
+
+        <section class="booking">
+
+            <section class="calendar">
+                <div class="calendar-header">
+                    <h2>ОКТЯБРЬ 2026</h2>
+
+                    <div class="month-arrows" aria-hidden="true">
+                        <span>&lt;</span>
+                        <span>&gt;</span>
+                    </div>
+                </div>
+
+                <div class="weekdays">
+                    <span>Пн</span>
+                    <span>Вт</span>
+                    <span>Ср</span>
+                    <span>Чт</span>
+                    <span>Пт</span>
+                    <span>Сб</span>
+                    <span>Вс</span>
+                </div>
+
+                <div class="calendar-days">
+                    <span class="empty-day"></span>
+                    <span class="empty-day"></span>
+                    <span class="empty-day"></span>
+
+                    <span class="day">1</span>
+                    <span class="day">2</span>
+                    <span class="day">3</span>
+                    <span class="day">4</span>
+
+                    <span class="day">5</span>
+                    <span class="day">6</span>
+                    <span class="day">7</span>
+                    <span class="day">8</span>
+                    <span class="day">9</span>
+                    <span class="day">10</span>
+                    <span class="day">11</span>
+
+                    <span class="day">12</span>
+                    <span class="day unavailable">13</span>
+                    <span class="day selected">14</span>
+                    <span class="day">15</span>
+                    <span class="day">16</span>
+                    <span class="day">17</span>
+                    <span class="day">18</span>
+
+                    <span class="day">19</span>
+                    <span class="day">20</span>
+                    <span class="day">21</span>
+                    <span class="day">22</span>
+                    <span class="day">23</span>
+                    <span class="day">24</span>
+                    <span class="day">25</span>
+
+                    <span class="day">26</span>
+                    <span class="day">27</span>
+                    <span class="day">28</span>
+                    <span class="day">29</span>
+                    <span class="day">30</span>
+                    <span class="day">31</span>
+                </div>
+            </section>
+
+            <section class="time-section">
+                <h2>Свободное время</h2>
+
+                <div class="time-slots">
+
+                    <div class="time-slot occupied">
+                        <span>10:00</span>
+                    </div>
+
+                    <div class="time-slot">
+                        <span>11:30</span>
+                    </div>
+                    <div class="time-slot">
+                        <span>13:00</span>
+                    </div>
+
+                    <div class="time-slot occupied">
+                        <span>14:30</span>
+                    </div>
+
+                    <div class="time-slot selected">
+                        <span>15:30</span>
+                    </div>
+
+                    <div class="time-slot">
+                        <span>17:00</span>
+                    </div>
+
+                </div>
+            </section>
+
+        </section>
+
+    </main>
+
+    <footer class="actions">
+        <button type="button" class="next-button">Далее</button>
+    </footer>
+
+</body>
 </html>

@@ -1,202 +1,233 @@
 <!DOCTYPE html>
 <html lang="ru">
-  <head>
-    <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>ÉLAIRE — Салон услуг</title>
-    <link rel="stylesheet" href="home.css" />
-  </head>
-  <body>
-    <div class="page">
-      <!-- header -->
-      <header class="header">
-        <div class="logo">
-          <span class="logo-text">ÉLAIRE</span>
-        </div>
-        <nav class="nav-links">
-          <div class="nav-item active"><a href="#">Услуги</a></div>
-          <div class="nav-item"><a href="#">Мастера</a></div>
-          <div class="nav-item"><a href="#">Отзывы</a></div>
-          <div class="nav-item"><a href="#">Контакты</a></div>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LAVENDER BEAUTY — Выбор даты и времени</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header class="header">
+        <a href="#" class="logo">LAVENDER BEAUTY</a>
+
+        <nav class="navigation">
+            <a href="#">Главная</a>
+            <a href="#">Услуги</a>
+            <a href="#">Мастера</a>
+            <a href="#">Контакты</a>
         </nav>
-        <button class="login-button"><span>Войти</span></button>
-      </header>
+    </header>
 
-      <!-- hero -->
-      <section class="hero">
-        <div class="hero-text-container">
-          <h1 class="hero-title">Запланируйте время для себя</h1>
-          <p class="hero-desc">
-            Эксклюзивное пространство заботы о красоте и вашем умиротворении.
-            Доверьте свой образ лучшим мастерам столицы.
-          </p>
-        </div>
-        <div class="hero-ctas">
-          <button
-            class="cta-service"
-            onclick="window.location.href='services.html'"
-          >
-            Записаться на услугу
-          </button>
-          <button class="cta-master">Выбрать мастера</button>
-        </div>
-      </section>
+    <main class="main">
 
-      <!-- popular services -->
-      <section class="popular-services">
-        <div class="section-header">
-          <span class="section-tag">Эксклюзивный уход</span>
-          <h2 class="section-title">Популярные услуги</h2>
-        </div>
-        <div class="services-grid">
-          <article class="service-card">
-            <div
-              class="service-card-image"
-              style="background-image: url('images/service-haircut.png')"
-            ></div>
-            <div class="service-card-body">
-              <h3 class="service-card-title">Фирменная стрижка &amp; Уход</h3>
-              <div class="service-card-meta">
-                <span class="price">4 500 ₽</span>
-                <span class="duration">60 мин</span>
-              </div>
-            </div>
-          </article>
-          <article class="service-card">
-            <div
-              class="service-card-image"
-              style="background-image: url('images/service-manicure.png')"
-            ></div>
-            <div class="service-card-body">
-              <h3 class="service-card-title">Эстетический японский маникюр</h3>
-              <div class="service-card-meta">
-                <span class="price">3 200 ₽</span>
-                <span class="duration">50 мин</span>
-              </div>
-            </div>
-          </article>
-          <article class="service-card">
-            <div
-              class="service-card-image"
-              style="background-image: url('images/service-spa.png')"
-            ></div>
-            <div class="service-card-body">
-              <h3 class="service-card-title">Глубокий спа-уход &amp; Массаж</h3>
-              <div class="service-card-meta">
-                <span class="price">6 500 ₽</span>
-                <span class="duration">90 мин</span>
-              </div>
-            </div>
-          </article>
-        </div>
-      </section>
+        <section class="intro">
+            <h1>Выберите дату и время</h1>
+            <p>Доступные даты и свободные интервалы для выбранного мастера.</p>
+        </section>
 
-      <!-- our masters -->
-      <section class="our-masters">
-        <div class="section-header">
-          <span class="section-tag">Наша гордость</span>
-          <h2 class="section-title">Наши мастера</h2>
-        </div>
-        <div class="masters-grid">
-          <article class="master-card">
-            <div
-              class="master-card-image"
-              style="background-image: url('images/master-ekaterina.png')"
-            ></div>
-            <div class="master-card-body">
-              <div class="master-info">
-                <h3 class="master-name">Екатерина Милова</h3>
-                <span class="master-role">Топ-стилист по волосам</span>
-              </div>
-              <div class="stars">
-                <span class="star"></span>
-                <span class="star"></span>
-                <span class="star"></span>
-                <span class="star"></span>
-                <span class="star"></span>
-                <span class="rating">5.0</span>
-              </div>
-            </div>
-          </article>
-          <article class="master-card">
-            <div
-              class="master-card-image"
-              style="background-image: url('images/master-alisa.png')"
-            ></div>
-            <div class="master-card-body">
-              <div class="master-info">
-                <h3 class="master-name">Алиса Розен</h3>
-                <span class="master-role">Мастер ногтевой эстетики</span>
-              </div>
-              <div class="stars">
-                <span class="star"></span>
-                <span class="star"></span>
-                <span class="star"></span>
-                <span class="star"></span>
-                <span class="star star-empty"></span>
-                <span class="rating">4.9</span>
-              </div>
-            </div>
-          </article>
-          <article class="master-card">
-            <div
-              class="master-card-image"
-              style="background-image: url('images/master-daniil.png')"
-            ></div>
-            <div class="master-card-body">
-              <div class="master-info">
-                <h3 class="master-name">Даниил Громов</h3>
-                <span class="master-role">Мастер спа &amp; Массажа</span>
-              </div>
-              <div class="stars">
-                <span class="star"></span>
-                <span class="star"></span>
-                <span class="star"></span>
-                <span class="star"></span>
-                <span class="star star-empty"></span>
-                <span class="rating">4.9</span>
-              </div>
-            </div>
-          </article>
-        </div>
-      </section>
+        <nav class="steps" aria-label="Этапы записи">
+            <span>01 Мастер</span>
+            <span class="step-line"></span>
+            <span>02 Услуга</span>
+            <span class="step-line"></span>
+            <strong>03 Дата и время</strong>
+            <span class="step-line"></span>
+            <span>04 Контакты</span>
+        </nav>
 
-      <!-- footer -->
-      <footer class="footer">
-        <div class="footer-top">
-          <div class="footer-brand">
-            <span class="brand-name">ÉLAIRE</span>
-            <span class="brand-desc"
-              >Пространство красоты и гармонии в самом сердце города. Дарим
-              моменты заботы о себе и подчеркиваем вашу уникальность.</span
-            >
-          </div>
-          <div class="footer-links-row">
-            <div class="links-col" style="width: 147px">
-              <span class="col-title">Услуги</span>
-              <a href="#">Стрижки &amp; Укладки</a>
-              <a href="#">Маникюр &amp; Педикюр</a>
-              <a href="#">Спа &amp; Массаж</a>
+        <section class="booking">
+
+            <div class="calendar">
+
+                <div class="calendar-header">
+                    <h2>ОКТЯБРЬ 2026</h2>
+
+                    <div class="month-arrows">
+                        <span>&lt;</span>
+                        <span>&gt;</span>
+                    </div>
+                </div>
+
+                <div class="calendar-days">
+
+                    <label class="day">
+                        <input type="radio" name="date" value="1">
+                        <span>1</span>
+                    </label>
+                    <label class="day">
+                        <input type="radio" name="date" value="2">
+                        <span>2</span>
+                    </label>
+                    <label class="day">
+                        <input type="radio" name="date" value="3">
+                        <span>3</span>
+                    </label>
+                    <label class="day">
+                        <input type="radio" name="date" value="4">
+                        <span>4</span>
+                    </label>
+                    <label class="day">
+                        <input type="radio" name="date" value="5">
+                        <span>5</span>
+                    </label>
+                    <label class="day">
+                        <input type="radio" name="date" value="6">
+                        <span>6</span>
+                    </label>
+                    <label class="day">
+                        <input type="radio" name="date" value="7">
+                        <span>7</span>
+                    </label>
+
+                    <label class="day">
+                        <input type="radio" name="date" value="8">
+                        <span>8</span>
+                    </label>
+                    <label class="day">
+                        <input type="radio" name="date" value="9">
+                        <span>9</span>
+                    </label>
+                    <label class="day">
+                        <input type="radio" name="date" value="10">
+                        <span>10</span>
+                    </label>
+                    <label class="day">
+                        <input type="radio" name="date" value="11">
+                        <span>11</span>
+                    </label>
+                    <label class="day">
+                        <input type="radio" name="date" value="12">
+                        <span>12</span>
+                    </label>
+                    <label class="day">
+                        <input type="radio" name="date" value="13" checked>
+                        <span>13</span>
+                    </label>
+                    <label class="day">
+                        <input type="radio" name="date" value="14">
+                        <span>14</span>
+                    </label>
+                    <label class="day">
+                        <input type="radio" name="date" value="15">
+                        <span>15</span>
+                    </label>
+                    <label class="day">
+                        <input type="radio" name="date" value="16">
+                        <span>16</span>
+                    </label>
+                    <label class="day">
+                        <input type="radio" name="date" value="17">
+                        <span>17</span>
+                    </label>
+                    <label class="day">
+                        <input type="radio" name="date" value="18">
+                        <span>18</span>
+                    </label>
+                    <label class="day">
+                        <input type="radio" name="date" value="19">
+                        <span>19</span>
+                    </label>
+                    <label class="day">
+                        <input type="radio" name="date" value="20">
+                        <span>20</span>
+                    </label>
+                    <label class="day">
+                        <input type="radio" name="date" value="21">
+                        <span>21</span>
+                    </label>
+
+                    <label class="day">
+                        <input type="radio" name="date" value="22">
+                        <span>22</span>
+                    </label>
+                    <label class="day">
+                        <input type="radio" name="date" value="23">
+                        <span>23</span>
+                    </label>
+                    <label class="day">
+                        <input type="radio" name="date" value="24">
+                        <span>24</span>
+                    </label>
+                    <label class="day">
+                        <input type="radio" name="date" value="25">
+                        <span>25</span>
+                    </label>
+                    <label class="day">
+                        <input type="radio" name="date" value="26">
+                        <span>26</span>
+                    </label>
+                    <label class="day">
+                        <input type="radio" name="date" value="27">
+                        <span>27</span>
+                    </label>
+                    <label class="day">
+                        <input type="radio" name="date" value="28">
+                        <span>28</span>
+                    </label>
+
+                    <label class="day">
+                        <input type="radio" name="date" value="29">
+                        <span>29</span>
+                    </label>
+                    <label class="day">
+                        <input type="radio" name="date" value="30">
+                        <span>30</span>
+                    </label>
+                    <label class="day">
+                        <input type="radio" name="date" value="31">
+                        <span>31</span>
+                    </label>
+
+                </div>
             </div>
-            <div class="links-col" style="width: 188px">
-              <span class="col-title">Контакты</span>
-              <a href="#">+7 (495) 123-45-67</a>
-              <a href="#">ул. Пречистенка, 12, Москва</a>
-              <a href="#">ежедневно: 10:00 - 22:00</a>
+
+            <div class="time-section">
+
+                <h2>Свободное время</h2>
+
+                <div class="time-slots">
+
+                    <label class="time-slot">
+                        <input type="radio" name="time" value="10:00">
+                        <span>10:00</span>
+                    </label>
+
+                    <label class="time-slot">
+                        <input type="radio" name="time" value="11:30">
+                        <span>11:30</span>
+                    </label>
+
+                    <label class="time-slot">
+                        <input type="radio" name="time" value="13:00">
+                        <span>13:00</span>
+                    </label>
+
+                    <label class="time-slot">
+                        <input type="radio" name="time" value="14:30">
+                        <span>14:30</span>
+                    </label>
+
+                    <label class="time-slot">
+                      <input type="radio" name="time" value="15:30">
+                        <span>15:30</span>
+                    </label>
+
+                    <label class="time-slot">
+                        <input type="radio" name="time" value="17:00" checked>
+                        <span>17:00</span>
+                    </label>
+
+                </div>
             </div>
-          </div>
+
+        </section>
+
+        <div class="actions">
+            <button type="button" class="next-button">Далее</button>
         </div>
-        <div class="footer-line"></div>
-        <div class="footer-bottom">
-          <span class="copy"
-            >© 2026 ÉLAIRE Beauty &amp; Wellness. Все права защищены.</span
-          >
-          <span class="legal"
-            >Политика конфиденциальности • Публичная оферта</span
-          >
-        </div>
-      </footer>
-    </div>
-  </body>
+
+    </main>
+
+</body>
 </html>
