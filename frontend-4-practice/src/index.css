@@ -1,15 +1,369 @@
-/* Глобальные стили.
-   Минимум: сброс отступов и шрифт по умолчанию.
-   Остальное — стили своей страницы — добавляем сами
-   (в этом файле или в отдельных .css для компонентов). */
-
 * {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
 }
 
 body {
-  min-height: 100vh;
-  font-family: sans-serif;
+    min-height: 100vh;
+    font-family: Arial, sans-serif;
+    background: #fcf5f4;
+    color: #393435;
+}
+
+button {
+    font: inherit;
+    cursor: pointer;
+}
+
+.header {
+    height: 65px;
+    padding: 0 6.5%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #fffafa;
+    border-bottom: 1px solid #eee2e1;
+}
+
+.logo {
+    color: #8e6573;
+    text-decoration: none;
+    font-size: 17px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+}
+
+.navigation {
+    display: flex;
+    align-items: center;
+    gap: 34px;
+}
+
+.navigation a {
+    color: #62585a;
+    text-decoration: none;
+    font-size: 13px;
+}
+
+.main {
+    width: 87%;
+    max-width: 940px;
+    margin: 0 auto;
+    padding: 42px 0 110px;
+}
+
+.intro {
+    margin-bottom: 30px;
+}
+
+.intro h1 {
+    font-size: 25px;
+    font-weight: 500;
+    margin-bottom: 10px;
+    color: #403638;
+}
+
+.intro p {
+    color: #8b7c7f;
+    font-size: 14px;
+}
+
+.steps {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    margin-bottom: 55px;
+    color: #a99a9d;
+    font-size: 12px;
+}
+
+.step {
+    white-space: nowrap;
+    font-weight: 400;
+}
+
+.step.active {
+    color: #b47d90;
+    font-weight: 700;
+}
+
+.step-line {
+    width: 35px;
+    height: 1px;
+    background: #dfcdd1;
+}
+
+.booking {
+    display: grid;
+    grid-template-columns: 384px 318px;
+    gap: 96px;
+    align-items: start;
+}
+
+.calendar,
+.time-section {
+    min-width: 0;
+}
+
+.calendar-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 25px;
+}
+
+.calendar-header h2,
+.time-section h2 {
+    font-size: 17px;
+    font-weight: 500;
+    color: #4a3e41;
+}
+
+.month-arrows {
+    display: flex;
+    gap: 10px;
+}
+
+.month-arrows button {
+    width: 29px;
+    height: 29px;
+    border: 1px solid #e3cfd4;
+    border-radius: 50%;
+    background: #fffafa;
+    color: #9c7180;
+    font-size: 17px;
+}
+
+.month-arrows button:hover {
+    background: #f0dfe3;
+}
+
+.weekdays,
+.calendar-days {
+    display: grid;
+    grid-template-columns: repeat(7, 42px);
+    gap: 15px;
+    justify-content: start;
+}
+
+.weekdays {
+    margin-bottom: 13px;
+}
+
+.weekdays span {
+    text-align: center;
+    font-size: 12px;
+    color: #9b898e;
+}
+
+.calendar-days {
+    row-gap: 12px;
+}
+
+.day,
+.empty-day {
+    width: 42px;
+    height: 39px;
+}
+
+.day {
+    border: 1px solid transparent;
+    border-radius: 5px;
+    background: transparent;
+    color: #51474a;
+    font-size: 13px;
+}
+
+.day:hover:not(:disabled) {
+    background: #f2e1e5;
+}
+
+.day.selected {
+    background: #c88fa1;
+    color: white;
+}
+
+.day:disabled {
+    color: #d7ccce;
+    cursor: default;
+}
+
+.time-section h2 {
+    margin-bottom: 25px;
+}
+
+.time-slots {
+    display: grid;
+    grid-template-columns: repeat(3, 94px);
+    gap: 18px;
+}
+
+.time-slot {
+    width: 94px;
+    height: 39px;
+    border: 1px solid #d9b8c2;
+    border-radius: 5px;
+    background: #fffafa;
+    color: #936c7a;
+    font-size: 13px;
+}
+
+.time-slot:hover:not(:disabled) {
+    background: #f2e1e5;
+}
+
+.time-slot.selected {
+    background: #c88fa1;
+    border-color: #c88fa1;
+    color: white;
+}
+
+.time-slot.occupied,
+.time-slot:disabled {
+    background: #f1e9e9;
+    border-color: #eadfe0;
+    color: #c4b8ba;
+    cursor: not-allowed;
+}
+
+.time-hint {
+    margin-top: 15px;
+    color: #9b898e;
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+.actions {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    min-height: 75px;
+    padding: 15px 6.5%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #fffafa;
+    border-top: 1px solid #eee2e1;
+}
+
+.booking-summary {
+    color: #786a6d;
+    font-size: 13px;
+}
+
+.next-button {
+    width: 135px;
+    height: 39px;
+    border: none;
+    border-radius: 5px;
+    background: #c88fa1;
+    color: white;
+    font-size: 13px;
+}
+
+.next-button:hover:not(:disabled) {
+    background: #b77c90;
+}
+
+.next-button:disabled {
+	background: #ddc5cc;
+    cursor: not-allowed;
+}
+
+@media (max-width: 760px) {
+    .header {
+        padding: 0 5%;
+    }
+
+    .navigation {
+        gap: 12px;
+    }
+
+    .navigation a {
+        font-size: 11px;
+    }
+
+    .main {
+        width: 90%;
+        padding-top: 30px;
+    }
+
+    .steps {
+        gap: 7px;
+        overflow-x: auto;
+        margin-bottom: 35px;
+    }
+
+    .step {
+        font-size: 10px;
+    }
+
+    .step-line {
+        min-width: 15px;
+    }
+
+    .booking {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+
+    .calendar,
+    .time-section {
+        width: 100%;
+    }
+
+    .weekdays,
+    .calendar-days {
+        justify-content: space-between;
+        grid-template-columns: repeat(7, minmax(0, 42px));
+        gap: 8px;
+    }
+
+    .day,
+    .empty-day {
+        width: 100%;
+    }
+
+    .time-slots {
+        grid-template-columns: repeat(3, minmax(0, 94px));
+        gap: 12px;
+    }
+
+    .time-slot {
+        width: 100%;
+    }
+}
+
+@media (max-width: 380px) {
+    .logo {
+        font-size: 13px;
+    }
+
+    .navigation {
+        gap: 7px;
+    }
+
+    .navigation a {
+        font-size: 10px;
+    }
+
+    .time-slots {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 8px;
+    }
+
+    .actions {
+        padding: 12px 5%;
+    }
+
+    .booking-summary {
+        max-width: 190px;
+        font-size: 11px;
+    }
+
+    .next-button {
+        width: 105px;
+    }
 }
