@@ -1,14 +1,82 @@
 <!DOCTYPE html>
 <html lang="ru">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Выбор даты и времени</title>
-    <link rel="stylesheet" href="styles.css" />
-  </head>
-  <body>
-    <div class="page">
-      <!-- Перенесите вашу верстку. Удалите статичные данные. Подключите скрипт -->
-    </div>
-  </body>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LAVENDER BEAUTY — Выбор даты и времени</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <header class="header">
+        <a href="#" class="logo">LAVENDER BEAUTY</a>
+
+        <nav class="navigation" aria-label="Основная навигация">
+            <a href="#">Главная</a>
+            <a href="#">Услуги</a>
+            <a href="#">Мастера</a>
+            <a href="#">Контакты</a>
+        </nav>
+    </header>
+
+    <main class="main">
+
+        <section class="intro">
+            <h1>Выберите дату и время</h1>
+            <p>Доступные даты и свободные интервалы для выбранного мастера.</p>
+        </section>
+
+        <nav class="steps" aria-label="Этапы записи">
+            <span class="step">01 Мастер</span>
+            <span class="step-line"></span>
+            <span class="step">02 Услуга</span>
+            <span class="step-line"></span>
+            <strong class="step active">03 Дата и время</strong>
+            <span class="step-line"></span>
+            <span class="step">04 Контакты</span>
+        </nav>
+
+        <section class="booking">
+
+            <section class="calendar">
+                <div class="calendar-header">
+                    <h2 id="monthTitle"></h2>
+
+                    <div class="month-arrows">
+                        <button id="prevMonth" type="button" aria-label="Предыдущий месяц">&lt;</button>
+                        <button id="nextMonth" type="button" aria-label="Следующий месяц">&gt;</button>
+                    </div>
+                </div>
+
+                <div class="weekdays">
+                    <span>Пн</span>
+                    <span>Вт</span>
+                    <span>Ср</span>
+                    <span>Чт</span>
+                    <span>Пт</span>
+                    <span>Сб</span>
+                    <span>Вс</span>
+                </div>
+
+                <div class="calendar-days" id="calendarDays"></div>
+            </section>
+
+            <section class="time-section">
+                <h2>Свободное время</h2>
+                <p class="selected-date" id="selectedDate"></p>
+                <div class="time-slots" id="timeSlots"></div>
+                <p class="time-hint" id="timeHint"></p>
+            </section>
+
+        </section>
+
+    </main>
+
+    <footer class="actions">
+        <div class="booking-summary" id="bookingSummary"></div>
+        <button type="button" class="next-button" id="nextButton" disabled>Далее</button>
+    </footer>
+
+</body>
 </html>

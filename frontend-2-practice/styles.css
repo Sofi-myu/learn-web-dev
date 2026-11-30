@@ -1,13 +1,377 @@
-/* Стили страницы.
-   Скопируйте с предудущей практики. */
-
 * {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
 }
 
 body {
-  min-height: 100vh;
-  font-family: sans-serif;
+    font-family: Arial, sans-serif;
+    background-color: #fcf5f4;
+    color: #303033;
+}
+
+.header {
+    height: 65px;
+    padding: 0 4.5%;
+    background-color: #ffffff;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo {
+    color: #303033;
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+
+.navigation {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+}
+
+.navigation a {
+    color: #555258;
+    text-decoration: none;
+    font-size: 13px;
+    transition: color 0.2s ease;
+}
+
+.navigation a:hover {
+    color: #c88fa1;
+}
+
+.main {
+    width: 87%;
+    max-width: 940px;
+    margin: 54px auto 0;
+}
+
+.intro h1 {
+    font-size: 25px;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+.intro p {
+    color: #858087;
+    font-size: 13px;
+}
+
+.steps {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    margin-top: 27px;
+    white-space: nowrap;
+}
+
+.step {
+    color: #aaa4a7;
+    font-size: 12px;
+    font-weight: 400;
+}
+
+.step.active {
+    color: #c88fa1;
+    font-weight: 600;
+}
+
+.step-line {
+    width: 35px;
+    height: 1px;
+    background-color: #e5d7da;
+}
+
+.booking {
+    display: grid;
+    grid-template-columns: 384px 318px;
+    column-gap: 96px;
+    margin-top: 31px;
+    padding: 0 15px;
+}
+
+.calendar {
+    width: 100%;
+}
+
+.calendar-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 24px;
+}
+
+.calendar-header h2 {
+    font-size: 14px;
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+
+.month-arrows {
+    display: flex;
+    gap: 18px;
+}
+
+.month-arrows button {
+    border: none;
+    background: transparent;
+    color: #c88fa1;
+    font-size: 18px;
+    cursor: pointer;
+}
+
+.month-arrows button:hover {
+    color: #b77c90;
+}
+
+.weekdays {
+    display: grid;
+    grid-template-columns: repeat(7, 42px);
+    gap: 15px;
+    margin-bottom: 12px;
+}
+
+.weekdays span {
+    width: 42px;
+    text-align: center;
+    color: #aaa4a7;
+    font-size: 11px;
+}
+
+.calendar-days {
+    display: grid;
+    grid-template-columns: repeat(7, 42px);
+    gap: 15px;
+}
+
+.empty-day {
+    width: 42px;
+    height: 39px;
+}
+
+.day {
+    width: 42px;
+    height: 39px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #ffffff;
+    border: 1px solid #eee3e5;
+    border-radius: 6px;
+    color: #555258;
+    font-size: 12px;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.day:hover:not(:disabled) {
+    border-color: #c88fa1;
+    color: #c88fa1;
+}
+
+.day.selected {
+    background-color: #c88fa1;
+    border-color: #c88fa1;
+    color: #ffffff;
+}
+
+.day.unavailable {
+    background-color: #f0ebeb;
+    border-color: #eee8e8;
+    color: #c4bfc0;
+    text-decoration: line-through;
+    cursor: not-allowed;
+}
+
+.day:disabled:not(.unavailable) {
+    background-color: #f5f1f1;
+    border-color: #eee8e8;
+    color: #c4bfc0;
+    cursor: not-allowed;
+}
+
+.time-section h2 {
+    font-size: 15px;
+    font-weight: 500;
+    margin-bottom: 24px;
+}
+
+.selected-date {
+    color: #858087;
+    font-size: 12px;
+    margin-top: -14px;
+    margin-bottom: 16px;
+}
+
+.time-slots {
+    display: grid;
+    grid-template-columns: repeat(3, 94px);
+    gap: 18px;
+}
+
+.time-slot {
+    width: 94px;
+    height: 39px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #ffffff;
+    border: 1px solid #eee3e5;
+    border-radius: 6px;
+    color: #555258;
+    font-size: 12px;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.time-slot:hover:not(:disabled) {
+    border-color: #c88fa1;
+    color: #c88fa1;
+}
+
+.time-slot.occupied {
+    background-color: #f0ebeb;
+    border-color: #eee8e8;
+    color: #bdb7b9;
+    text-decoration: line-through;
+    cursor: not-allowed;
+}
+
+.time-slot.selected {
+    background-color: #c88fa1;
+    border-color: #c88fa1;
+    color: #ffffff;
+}
+
+.time-slot:disabled {
+    cursor: not-allowed;
+}
+.time-hint {
+    margin-top: 18px;
+    color: #858087;
+    font-size: 12px;
+}
+
+.actions {
+    width: 87%;
+    max-width: 940px;
+    margin: 38px auto 0;
+    padding: 0 15px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+}
+
+.booking-summary {
+    color: #858087;
+    font-size: 12px;
+}
+
+.next-button {
+    width: 135px;
+    height: 39px;
+    border: none;
+    border-radius: 5px;
+    background-color: #c88fa1;
+    color: #ffffff;
+    font-size: 13px;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.next-button:hover:not(:disabled) {
+    background-color: #b77c90;
+}
+
+.next-button:disabled {
+    background-color: #d8c3ca;
+    cursor: not-allowed;
+}
+
+@media (max-width: 760px) {
+    .header {
+        height: auto;
+        min-height: 65px;
+        padding: 15px 5%;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .navigation {
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+
+    .main {
+        width: 90%;
+        margin-top: 35px;
+    }
+
+    .intro h1 {
+        font-size: 22px;
+    }
+
+    .steps {
+        flex-wrap: wrap;
+        gap: 7px;
+    }
+
+    .step {
+        font-size: 10px;
+    }
+
+    .step-line {
+        width: 15px;
+    }
+
+    .booking {
+        grid-template-columns: 1fr;
+        row-gap: 35px;
+        padding: 0;
+    }
+
+    .calendar-days,
+    .weekdays {
+        grid-template-columns: repeat(7, minmax(0, 1fr));
+        gap: 8px;
+    }
+
+    .day,
+    .empty-day {
+        width: 100%;
+    }
+
+    .weekdays span {
+        width: 100%;
+    }
+
+    .time-slots {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 12px;
+    }
+
+    .time-slot {
+        width: 100%;
+    }
+
+    .actions {
+        width: 90%;
+        padding: 0;
+        margin-top: 30px;
+    }
+}
+
+@media (max-width: 380px) {
+    .time-slots {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .step-line {
+        width: 8px;
+    }
 }
